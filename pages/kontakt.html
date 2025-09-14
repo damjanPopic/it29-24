@@ -1,0 +1,54 @@
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt - AutoDelovi.rs</title>
+    <link rel="icon" href="../images/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <img src="../images/logo.png" alt="Logo" width="120">
+        <nav>
+            <ul>
+                <li><a href="../index.html">Početna</a></li>
+                <li><a href="o-nama.html">O nama</a></li>
+                <li><a href="proizvodi.html">Proizvodi</a></li>
+                <li><a href="galerija.html">Galerija</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Kontaktirajte nas</h1>
+        <form action="#" method="post">
+            <label for="ime">Ime i prezime:</label><br>
+            <input type="text" id="ime" name="ime" required><br><br>
+
+            <label for="email">Email adresa:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="telefon">Telefon:</label><br>
+            <input type="tel" id="telefon" name="telefon"><br><br>
+
+            <label for="vrsta">Vrsta upita:</label><br>
+            <select id="vrsta" name="vrsta">
+                <option value="narudzbina">Narudžbina</option>
+                <option value="pitanje">Pitanje</option>
+                <option value="saradnja">Saradnja</option>
+            </select><br><br>
+
+            <label for="poruka">Poruka:</label><br>
+            <textarea id="poruka" name="poruka" rows="5" cols="40" required></textarea><br><br>
+
+            <label><input type="checkbox" required> Slažem se sa uslovima korišćenja</label><br><br>
+
+            <button type="submit">Pošalji</button>
+            <button type="reset">Poništi</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 AutoDelovi.rs</p>
+    </footer>
+</body>
+</html>
